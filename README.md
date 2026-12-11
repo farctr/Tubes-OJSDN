@@ -11,4 +11,4 @@ Implementasi monitoring jaringan pada Host 2 menggunakan Prometheus, Grafana, da
 https://github.com/syakirasyrf/OJSDN-LLM-Agentic
 ## Authors
 - Fitri Syakira S — 18124011
-- Farisha Citra H — 1812400
+- Farisha Citra H — 18124004
